@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Productivity Dashboard</h1>
+
+  <!-- Task Section -->
+  <div class="box">
+    <h2>Task Manager</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter task..." />
+    <button id="addBtn">Add</button>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Quote Section -->
+  <div class="box">
+    <h2>Motivational Quote</h2>
+    <p id="quote" class="quote">Loading quote...</p>
+    <button id="refreshQuote">New Quote</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
